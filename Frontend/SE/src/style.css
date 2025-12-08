@@ -1,0 +1,123 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  --anim-ease: cubic-bezier(.2,.9,.3,1);
+  --anim-fast: 220ms;
+}
+
+.nav-entrance{ animation: navPop 640ms var(--anim-ease) both }
+@keyframes navPop{ 0%{ opacity:0; transform: translateY(-12px) scale(.985) } 60%{ opacity:1; transform: translateY(0) scale(1.01) } 100%{ transform:none } }
+
+.float-img{ animation: floatSmall 6s ease-in-out infinite alternate }
+@keyframes floatSmall{ 0%{ transform: translateY(0) } 100%{ transform: translateY(-6px) } }
+
+.btn{ transition: transform var(--anim-fast) var(--anim-ease), box-shadow var(--anim-fast) var(--anim-ease) }
+.btn:active{ transform: translateY(2px) scale(.995) }
+
+.stagger > *{ will-change: opacity, transform }
+
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: none;
+}
+a:hover {
+  color: #535bf2;
+}
+
+/* Make sure anchors do not show underlines in any state across the app */
+a, a:link, a:visited, a:hover, a:active {
+  text-decoration: none !important;
+}
+
+/* Utility class to explicitly remove underlines where needed */
+.no-underline{ text-decoration: none !important }
+
+html, body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+.card {
+  padding: 2em;
+}
+
+#app {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0; 
+  text-align: center;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+/* Global price styles */
+.price-new {
+  color: #1e8838;
+  font-weight: 600;
+  background: #eaffea;
+  padding: 4px 12px;
+  border-radius: 6px;
+}

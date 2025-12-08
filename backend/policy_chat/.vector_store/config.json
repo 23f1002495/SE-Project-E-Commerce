@@ -1,0 +1,7 @@
+{
+  "pdf_mtime": 1765213518.5130067,
+  "chunk_size": 800,
+  "chunk_overlap": 200,
+  "embedding_model": "all-MiniLM-L6-v2",
+  "num_chunks": 4
+}
